@@ -50,13 +50,14 @@ The dataset is sourced from the [Kaggle Titanic competition](https://www.kaggle.
 The final model achieves a good accuracy score (mention your score here if you want). This project helped me solidify skills in data preprocessing, visualization, and machine learning model building.
 
 ## About Me
-I am Keletso Mashabela, a data scientist building a portfolio in machine learning and data analytics. Feel free to connect or check out my other projects!
+I am Keletso Mashabela, a recent data science graduate building a portfolio in machine learning and data analytics. Feel free to connect or check out my other projects!
 
 ## License
 This project is open source under the MIT License.
 
 ## Contact
-GitHub: Kay2304
+GitHub: https://github.com/Kay2304
+Kaggle: https://www.kaggle.com/kay2304
 LinkedIn: https://www.linkedin.com/in/keletso-mashabela-2a6a86248/
 Email:keletso.xavi2@gmail.com
 ## Thank you for checking out my project!
